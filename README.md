@@ -6,7 +6,7 @@
 
 Prometheus metrics exporter for 1Password.
 
-## ✨ Features
+## Features
 
 1password-exporter is a Rust-based Prometheus exporter with these features:
 
@@ -14,7 +14,7 @@ Prometheus metrics exporter for 1Password.
 - **Collect comprehensive 1Password metrics** — account, user, group, vault, item, document, service account, and rate limit data, with build info embedded at compile time
 - **Docker image for deployment** — includes OP CLI pre-installed
 
-## 🚀 How to use
+## How to use
 
 You have two options to use 1password-exporter: the binary CLI or the Docker image.
 
@@ -53,7 +53,7 @@ Options:
           Print version
 ```
 
-### 🐳 Using Docker
+### Using Docker
 
 The recommended launch option is using Docker. The image already includes OP CLI.
 
@@ -69,7 +69,7 @@ docker container run --interactive --tty --rm \
 
 Metrics are now served at `http://localhost:9999/metrics`.
 
-#### ⚙️ Environment variables
+#### Environment variables
 
 | Key | Description |
 | --- | ----------- |
@@ -78,7 +78,7 @@ The exporter does not currently use any environment variables.
 
 For more usage examples, including a sample Grafana dashboard, see the [examples](/examples) directory.
 
-## 📏 Available Metrics
+## Available Metrics
 
 The exporter collects the following metrics via the 1Password CLI:
 
@@ -95,7 +95,7 @@ The exporter collects the following metrics via the 1Password CLI:
 
 See [`tests/expected_metrics.txt`](tests/expected_metrics.txt) for the full list of available metrics.
 
-## ⚠️ Limitations
+## Limitations
 
 Due to how the OP CLI and the exporter work, there are several known limitations:
 
@@ -104,10 +104,10 @@ Due to how the OP CLI and the exporter work, there are several known limitations
 - Some vaults, such as Private, cannot be shared with a service account, so metrics for those vaults cannot be collected.
 - Metrics that consume quota (`document`, `item`, and `vault`) are subject to 1Password API rate limiting.
 
-## 💖 Contributing
+## Contributing
 
 Please refer to [CONTRIBUTING.md](./CONTRIBUTING.md) for more information on how to contribute to this project.
 
-## 📜 License
+## License
 
 This project is licensed under the MIT License.
