@@ -18,7 +18,7 @@ Prometheus metrics exporter for 1Password.
 
 You have two options to use 1password-exporter: the binary CLI or the Docker image.
 
-### ⌨️ Using the binary CLI
+### Using the binary CLI
 
 > [!NOTE]
 > You should have 1Password CLI (`op`) installed and accessible.
